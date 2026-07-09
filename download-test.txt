@@ -1,0 +1,4 @@
+FetchFence download endpoint test fixture.
+Created: 2026-07-09
+Verification string: FF-DOWNLOAD-7f3a91c2
+This file is 137 bytes long and its content will not change.
